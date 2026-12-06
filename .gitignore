@@ -44,3 +44,29 @@ __pycache__/
 
 # local account store (lib/auth/users.ts)
 .data/
+
+node_modules/
+venv/
+.venv/
+env/
+*.pyc
+.next/
+dist/
+build/
+.cache/
+.turbopack/
+*.class
+.idea/
+.vscode/
+Thumbs.db
+*.mp4
+*.MP4
+*.avi
+*.mkv
+*.mov
+*.iso
+*.tar.gz
+*.zip
+*.exe
+*.dll
+*.pkl
